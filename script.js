@@ -9,6 +9,15 @@ const projects = [
     featured: true
   },
   {
+    title: "Project Finance Bot",
+    description: "Chatbot keuangan real-time dengan dashboard interaktif, integrasi WebSocket, Node.js, dan backend Python gRPC.",
+    category: "web",
+    tags: ["Python", "Node.js", "WebSocket", "gRPC"],
+    url: "https://github.com/clarissazea/Project-Finance-Bot",
+    preview: "preview-web",
+    featured: true
+  },
+  {
     title: "Deteksi Parkir Liar Real-Time",
     description: "Pipeline big data dan YOLOv8 untuk mendeteksi kendaraan yang parkir liar secara otomatis.",
     category: "data",
