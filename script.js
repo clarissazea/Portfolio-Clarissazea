@@ -18,11 +18,91 @@ const projects = [
     featured: true
   },
   {
-    title: "Project Mobile App",
-    description: "Slot untuk proyek Android yang belum dimasukkan ke GitHub. Lengkapi nama, deskripsi, dan tautan demo.",
+    title: "Intent & Database CRUD",
+    description: "Aplikasi Android dengan navigasi antar Activity, SQLite, serta fitur tambah, ubah, hapus, dan tampil data.",
     category: "mobile",
-    tags: ["Android", "Mobile", "Coming Soon"],
-    url: "#",
+    tags: ["Android", "Java", "SQLite"],
+    url: "https://github.com/clarissazea/intent",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "Kalkulator Luas",
+    description: "Aplikasi Android Kotlin untuk menghitung luas bangun datar melalui antarmuka sederhana.",
+    category: "mobile",
+    tags: ["Kotlin", "Android", "Calculator"],
+    url: "https://github.com/clarissazea/KalkulatorLuas",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "Maps",
+    description: "Aplikasi Android dengan tampilan dan kontrol peta untuk eksplorasi lokasi.",
+    category: "mobile",
+    tags: ["Android", "Java", "Maps"],
+    url: "https://github.com/clarissazea/Maps",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "My Application",
+    description: "Proyek Android Jetpack Compose sebagai dasar pengembangan antarmuka modern.",
+    category: "mobile",
+    tags: ["Android", "Kotlin", "Compose"],
+    url: "https://github.com/clarissazea/MyApplication",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "P04 CRUD",
+    description: "Aplikasi Android untuk implementasi operasi CRUD pada data aplikasi.",
+    category: "mobile",
+    tags: ["Android", "CRUD", "Mobile"],
+    url: "https://github.com/clarissazea/P04CRUD",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "P05 ListView",
+    description: "Aplikasi Android untuk menampilkan dan mengelola kumpulan data menggunakan ListView.",
+    category: "mobile",
+    tags: ["Android", "Java", "ListView"],
+    url: "https://github.com/clarissazea/P05-ListView",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "P06 Kamera",
+    description: "Aplikasi Android yang memanfaatkan fitur kamera perangkat untuk menangkap gambar.",
+    category: "mobile",
+    tags: ["Android", "Java", "Camera"],
+    url: "https://github.com/clarissazea/P06_Kamera",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "P07 Sensor",
+    description: "Aplikasi Android untuk membaca dan memanfaatkan sensor perangkat secara real-time.",
+    category: "mobile",
+    tags: ["Android", "Java", "Sensor"],
+    url: "https://github.com/clarissazea/P07_Sensor",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "P08 Qiblat Finder",
+    description: "Aplikasi Android untuk membantu menentukan arah kiblat berdasarkan lokasi pengguna.",
+    category: "mobile",
+    tags: ["Android", "Java", "Location"],
+    url: "https://github.com/clarissazea/P08_QiblatFinder",
     preview: "preview-mobile",
     featured: false,
     phone: true
