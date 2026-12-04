@@ -34,7 +34,8 @@ button { font: inherit; }
 .hero-visual { display: flex; justify-content: flex-end; }
 .profile-frame { width: min(420px, 100%); aspect-ratio: 0.92; position: relative; overflow: hidden; background: var(--lime); border: 1px solid var(--ink); }
 .profile-grid { position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 36px 36px; }
-.profile-monogram { position: absolute; width: 270px; height: 270px; left: 50%; top: 50%; transform: translate(-50%, -50%); border-radius: 50%; background: var(--ink); color: var(--lime); display: grid; place-items: center; font-family: "Space Grotesk", sans-serif; font-size: 92px; font-weight: 700; letter-spacing: -0.08em; }
+.profile-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 24%; filter: saturate(0.86) contrast(1.02); }
+.profile-frame::after { content: ""; position: absolute; inset: 0; border: 16px solid rgba(244, 241, 232, 0.08); pointer-events: none; }
 .status-card { position: absolute; right: 18px; top: 18px; width: 112px; height: 112px; background: var(--paper); border: 1px solid var(--ink); display: flex; flex-direction: column; justify-content: center; align-items: center; }
 .status-card span { font-family: "Space Grotesk", sans-serif; font-size: 38px; font-weight: 700; }
 .status-card small { font-family: "DM Mono", monospace; text-transform: uppercase; font-size: 9px; }
@@ -107,7 +108,7 @@ footer > a span { font-size: 0.7em; }
   .hero h1 { font-size: 54px; }
   .intro { font-size: 15px; }
   .profile-frame { width: 100%; }
-  .profile-monogram { width: 210px; height: 210px; font-size: 70px; }
+  .profile-photo { object-position: center 20%; }
   .signal-strip { overflow: hidden; justify-content: flex-start; padding: 0 20px; white-space: nowrap; }
   .projects-section { padding: 70px 20px 80px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 24px; }
