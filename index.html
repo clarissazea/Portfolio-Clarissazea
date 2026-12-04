@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio proyek Clarissa Aydin Rahmazea">
+  <title>Clarissa Aydin | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Beranda">CAR<span>.</span></a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Available for opportunities</p>
+        <h1 id="hero-title">Clarissa<br>Aydin Rahmazea</h1>
+        <p class="intro">Mahasiswa Informatika yang membangun perangkat lunak, mengeksplorasi data, dan membuat solusi digital yang dekat dengan kebutuhan pengguna.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Lihat project <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="https://github.com/clarissazea" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Ringkasan profil">
+        <div class="profile-frame">
+          <div class="profile-grid" aria-hidden="true"></div>
+          <div class="profile-monogram">CA</div>
+          <div class="status-card"><span>37</span><small>repositories</small></div>
+          <div class="role-card">INFORMATICS / IT'24</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Area keahlian">
+      <span>Web Development</span><i></i><span>Mobile Development</span><i></i><span>Data & AI</span><i></i><span>Cybersecurity</span>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> Selected work</p>
+          <h2>Projects</h2>
+        </div>
+        <div class="filters" aria-label="Filter proyek">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="web">Web</button>
+          <button class="filter" type="button" data-filter="mobile">Mobile</button>
+          <button class="filter" type="button" data-filter="data">Data & AI</button>
+        </div>
+      </div>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-label">About</div>
+      <div class="about-copy">
+        <h2>Saya menikmati proses mengubah masalah yang kompleks menjadi produk digital yang mudah digunakan.</h2>
+        <p>Minat saya meliputi pengembangan web, aplikasi mobile, analisis data, kecerdasan buatan, jaringan, dan keamanan sistem. Setiap proyek menjadi latihan untuk memperkuat pemahaman teknis sekaligus menghasilkan dampak yang nyata.</p>
+      </div>
+      <div class="skills">
+        <p>Core stack</p>
+        <ul>
+          <li>TypeScript</li><li>Python</li><li>Kotlin</li><li>HTML & CSS</li><li>Java</li><li>C</li><li>Jupyter</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Have a project in mind?</p>
+    <a href="https://github.com/clarissazea">Let's work together <span>↗</span></a>
+    <div class="footer-bottom">
+      <span>© 2026 Clarissa Aydin</span>
+      <a href="https://github.com/clarissazea" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
