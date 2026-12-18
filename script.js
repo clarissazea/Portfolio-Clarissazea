@@ -27,33 +27,53 @@ const projects = [
     featured: true
   },
   {
-    title: "Intent & Database CRUD",
+    title: "P03 Intent & Database CRUD",
     description: "Aplikasi Android dengan navigasi antar Activity, SQLite, serta fitur tambah, ubah, hapus, dan tampil data.",
     category: "mobile",
     tags: ["Android", "Java", "SQLite"],
-    url: "https://github.com/clarissazea/intent",
+    url: "https://github.com/clarissazea/P03_Intent",
     preview: "preview-mobile",
     featured: false,
     phone: true
   },
   {
-    title: "Kalkulator Luas",
+    title: "P02 Kalkulator Luas",
     description: "Aplikasi Android Kotlin untuk menghitung luas bangun datar melalui antarmuka sederhana.",
     category: "mobile",
     tags: ["Kotlin", "Android", "Calculator"],
-    url: "https://github.com/clarissazea/KalkulatorLuas",
+    url: "https://github.com/clarissazea/P02_KalkulatorLuas",
     preview: "preview-mobile",
     featured: false,
     phone: true
   },
   {
-    title: "Maps",
+    title: "P11 Maps",
     description: "Aplikasi Android dengan tampilan dan kontrol peta untuk eksplorasi lokasi.",
     category: "mobile",
     tags: ["Android", "Java", "Maps"],
-    url: "https://github.com/clarissazea/Maps",
+    url: "https://github.com/clarissazea/P11_Maps",
     preview: "preview-mobile",
     featured: false,
+    phone: true
+  },
+  {
+    title: "P12 Maps GPS",
+    description: "Aplikasi Android Maps dengan fitur lokasi GPS, navigasi, dan perhitungan rute.",
+    category: "mobile",
+    tags: ["Android", "Java", "GPS", "Maps"],
+    url: "https://github.com/clarissazea/P12_Maps-GPS",
+    preview: "preview-mobile",
+    featured: false,
+    phone: true
+  },
+  {
+    title: "MLAKU Final Project Pemmob",
+    description: "Final project pengembangan aplikasi mobile MLAKU dengan fitur navigasi dan pengalaman pengguna.",
+    category: "mobile",
+    tags: ["Android", "Kotlin", "Final Project"],
+    url: "https://github.com/clarissazea/MLAKU-FinalProject-Pemmob",
+    preview: "preview-mobile",
+    featured: true,
     phone: true
   },
   {
@@ -71,7 +91,7 @@ const projects = [
     description: "Aplikasi Android untuk implementasi operasi CRUD pada data aplikasi.",
     category: "mobile",
     tags: ["Android", "CRUD", "Mobile"],
-    url: "https://github.com/clarissazea/P04CRUD",
+    url: "https://github.com/clarissazea/P04_CRUD",
     preview: "preview-mobile",
     featured: false,
     phone: true
@@ -81,7 +101,7 @@ const projects = [
     description: "Aplikasi Android untuk menampilkan dan mengelola kumpulan data menggunakan ListView.",
     category: "mobile",
     tags: ["Android", "Java", "ListView"],
-    url: "https://github.com/clarissazea/P05-ListView",
+    url: "https://github.com/clarissazea/P05_ListView",
     preview: "preview-mobile",
     featured: false,
     phone: true
